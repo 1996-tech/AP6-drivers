@@ -1,0 +1,24 @@
+# Ignore everything by default
+*
+# But let git descend into subdirectories
+!*/
+# Whitelist scripts / code / config
+!*.sh
+!*.csh
+!*.bash
+!*.py
+!*.pl
+!*.awk
+!*.f
+!*.f90
+!*.F90
+!*.nml
+!*.cfg
+!*.ini
+!*.yaml
+!*.yml
+!*.json
+!*.md
+!*.expr
+!Makefile
+!.gitignore
